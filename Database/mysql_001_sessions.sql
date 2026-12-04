@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS SESSAO (
+    token_hash CHAR(64) CHARACTER SET ascii COLLATE ascii_bin PRIMARY KEY,
+    id_usuario INT UNSIGNED NOT NULL,
+    expira_em DATETIME NOT NULL,
+    FOREIGN KEY (id_usuario) REFERENCES USUARIO (id_usuario) ON DELETE CASCADE
+);
