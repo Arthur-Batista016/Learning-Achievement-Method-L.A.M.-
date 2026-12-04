@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matérias · L.A.M (LearnAchievementMethod)</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+  
+<body class="cursos">
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="header">
+    <a class="brand" href="index.html" aria-label="L.A.M, página inicial"><svg class="symbol small icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v5c3 3 9 3 12 0v-5m4-2v6"/></svg> L.A.M</a>
+    <nav aria-label="Navegação principal"><a href="index.html">Início</a><a href="cursos.html" aria-current="page">Matérias</a><a href="ranking.html">Ranking</a><a href="perfil.html">Perfil</a><a href="professor.html" data-teacher-nav hidden>Área do professor</a></nav>
+    <div class="header-actions"><a data-header-guest href="login.html">Entrar</a><a data-header-guest class="button outline" href="cadastro.html">Começar Grátis →</a><a class="header-avatar" href="perfil.html" data-header-profile hidden aria-label="Meu perfil" title="Meu perfil"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 22v-2a8 8 0 0 1 16 0v2z"/></svg></a></div>
+  </header>
+
+  
+  <main id="conteudo">
+    <section class="course-intro centered"><span class="tag">HUB DE APRENDIZADO // ESCOLHA SEU CAMINHO</span><h1>Escolha sua matéria e inicie sua<br> jornada gamificada</h1><p>Selecione o domínio de conhecimento que deseja conquistar hoje. Ganhe XP em cada micro-desafio, suba no Ranking e chegue ao topo.</p></section>
+    <section class="course-grid two" aria-label="Matérias disponíveis"></section><template id="course-card"><article class="panel course"><div class="course-title"><svg class="symbol large icon-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v14"/></svg><h2></h2></div><p class="course-description"></p><div class="course-games"></div></article></template>
+    <section id="resumo" class="catalog-profile centered"><a class="button outline" href="perfil.html">Ver meu perfil e XP</a></section>
+    <p class="centered" id="app-status" role="status"></p>
+  </main>
+  <footer><div class="foot-title"><strong>L.A.M</strong><strong>LEARNING ACHIEVEMENT METHOD</strong></div><div class="copyright">© 2025 L.A.M. Todos os direitos reservados.</div></footer>
+</body>
+</html>
