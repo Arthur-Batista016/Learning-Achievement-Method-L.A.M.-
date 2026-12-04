@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meu perfil · L.A.M (LearnAchievementMethod)</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body class="cursos">
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="header">
+    <a class="brand" href="index.html" aria-label="L.A.M, página inicial"><svg class="symbol small icon-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v5c3 3 9 3 12 0v-5m4-2v6"/></svg> L.A.M</a>
+    <nav aria-label="Navegação principal"><a href="index.html">Início</a><a href="cursos.html">Matérias</a><a href="ranking.html">Ranking</a><a href="perfil.html" aria-current="page">Perfil</a><a href="professor.html" data-teacher-nav hidden>Área do professor</a></nav>
+    <div class="header-actions">
+      <a data-header-guest href="login.html">Entrar</a>
+      <a data-header-guest class="button outline" href="cadastro.html">Começar Grátis →</a>
+      <a class="header-avatar" href="perfil.html" data-header-profile hidden aria-label="Meu perfil" title="Meu perfil">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="8" r="4"/><path d="M4 22v-2a8 8 0 0 1 16 0v2z"/>
+        </svg>
+      </a>
+    </div>
+  </header>
+  <main id="conteudo">
+    <section class="rank-intro centered"><h1>Meu perfil</h1><p>Consulte seus dados e o XP total conquistado nos jogos.
+      </p>
+    </section>
+    <section class="panel summary" id="resumo">
+      <div class="course-title">
+        <svg class="symbol icon-progress" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M4 20h16M6 16v-4m6 4V8m6 8V4"/>
+        </svg>
+        <div>
+          <h2>Dados da conta</h2>
+        </div>
+      </div>
+      <div id="perfil-dados">
+      </div>
+    </section>
+    <p class="centered" id="app-status" role="status"></p>
+  </main>
+  <footer>
+    <div class="foot-title"><strong>L.A.M</strong>
+      <strong>LEARNING ACHIEVEMENT METHOD</strong>
+    </div>
+    <div class="copyright">© 2025 L.A.M. Todos os direitos reservados.</div>
+  </footer>
+</body>
+</html>
